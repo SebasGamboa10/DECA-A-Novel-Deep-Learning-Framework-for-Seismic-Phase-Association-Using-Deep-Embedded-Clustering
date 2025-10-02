@@ -1,0 +1,5 @@
+event_id,pick_time,station,network,location,channel,phase_hint,polarity,onset,method
+137,2023-02-18 12:33:10.000,VPLC,OV,,,P,,,
+137,2023-02-18 12:33:10.740,VPLC,OV,,,S,,,
+433,2023-02-18 12:33:34.720,VBPN,OV,,,P,,,
+433,2023-02-18 12:33:36.470,VBPN,OV,,,S,,,

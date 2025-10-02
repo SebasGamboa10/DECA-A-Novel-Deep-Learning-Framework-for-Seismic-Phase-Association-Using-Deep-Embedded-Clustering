@@ -1,0 +1,5 @@
+event_id,pick_time,station,network,location,channel,phase_hint,polarity,onset,method
+150,2023-02-18 18:12:34.000,VPLC,OV,,,P,,,
+150,2023-02-18 18:12:36.390,VPLC,OV,,,S,,,
+52,2023-02-18 18:13:28.000,COVE,OV,,,P,,,
+52,2023-02-18 18:13:34.010,COVE,OV,,,S,,,

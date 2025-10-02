@@ -1,0 +1,27 @@
+================== Overal Info ==============================
+date of report: 2025-07-22 03:22:26.805961
+input_hdf5: /work/sgamboa/DECA_RESULTS_2/2023-49/DETECTION/WAVES_processed_hdfs/VPVF.hdf5
+input_csv: /work/sgamboa/DECA_RESULTS_2/2023-49/DETECTION/WAVES_processed_hdfs/VPVF.csv
+input_model: /work/sgamboa/EQTransformer/ModelsAndSampleData/EqT_model2.h5
+output_dir: /work/sgamboa/DECA_RESULTS_2/2023-49/DETECTION/RESULTS/VPVF_outputs
+================== Prediction Parameters =======================
+finished the prediction in:  0 hours and 26 minutes and 26.86 seconds 
+detected: 27 events.
+writting_probability_outputs: False
+loss_types: ['binary_crossentropy', 'binary_crossentropy', 'binary_crossentropy']
+loss_weights: [0.02, 0.4, 0.58]
+batch_size: 500
+================== Other Parameters =========================
+normalization_mode: std
+estimate uncertainty: True
+number of Monte Carlo sampling: 50
+detection_threshold: 0.75
+P_threshold: 0.8
+S_threshold: 0.6
+number_of_plots: 10
+use_multiprocessing: False
+gpuid: 0
+gpu_limit: None
+keepPS: True
+allowonlyS: False
+spLimit: 60 seconds

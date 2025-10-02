@@ -1,0 +1,5 @@
+event_id,pick_time,station,network,location,channel,phase_hint,polarity,onset,method
+349,2023-02-18 08:37:33.000,VBPN,OV,,,P,,,
+349,2023-02-18 08:37:34.850,VBPN,OV,,,S,,,
+299,2023-02-18 08:37:37.000,RIFO,OV,,,P,,,
+299,2023-02-18 08:37:40.750,RIFO,OV,,,S,,,

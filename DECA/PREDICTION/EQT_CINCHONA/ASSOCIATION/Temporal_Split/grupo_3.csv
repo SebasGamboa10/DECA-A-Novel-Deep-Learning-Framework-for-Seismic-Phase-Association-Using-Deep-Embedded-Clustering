@@ -1,0 +1,5 @@
+event_id,pick_time,station,network,location,channel,phase_hint,polarity,onset,method
+294,2023-02-18 00:11:46.000,RIFO,OV,,,P,,,
+294,2023-02-18 00:11:46.570,RIFO,OV,,,S,,,
+257,2023-02-18 00:11:59.000,VPEM,OV,,,P,,,
+257,2023-02-18 00:12:07.590,VPEM,OV,,,S,,,

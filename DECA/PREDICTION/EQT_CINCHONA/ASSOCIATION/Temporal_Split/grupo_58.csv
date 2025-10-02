@@ -1,0 +1,3 @@
+event_id,pick_time,station,network,location,channel,phase_hint,polarity,onset,method
+20,2023-02-18 06:34:29.000,COVE,OV,,,P,,,
+20,2023-02-18 06:34:32.250,COVE,OV,,,S,,,

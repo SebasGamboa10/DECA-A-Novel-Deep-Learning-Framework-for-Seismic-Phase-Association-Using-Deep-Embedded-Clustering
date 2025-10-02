@@ -1,0 +1,2135 @@
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_96.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_96.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_180.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_180.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_84.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([8, 4, 6000])
+Number of samples in train_loader: 8
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_84.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_266.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_266.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_227.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_227.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_147.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_147.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_46.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_46.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_184.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_184.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_202.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_202.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_4.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_4.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_248.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_248.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_78.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([10, 4, 6000])
+Number of samples in train_loader: 10
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+File: grupo_78.csv — Best method: HDBSCAN, Clusters: 2, Silhouette: 0.9195, DB: 0.0832
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_73.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([13, 4, 6000])
+Number of samples in train_loader: 13
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+File: grupo_73.csv — Best method: HDBSCAN, Clusters: 2, Silhouette: 0.9238, DB: 0.0886
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_133.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_133.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_81.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([3, 4, 6000])
+Number of samples in train_loader: 3
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_81.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_238.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_238.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_256.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_256.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_123.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_123.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_263.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_263.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_183.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_183.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_213.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_213.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_237.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_237.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_130.csv
+[ERROR] Failed to load data from grupo_130.csv: float division by zero
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_131.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_131.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_245.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_245.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_138.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_138.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_37.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_37.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_258.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_258.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_206.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_206.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_55.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_55.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_171.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_171.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_25.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_25.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_61.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_61.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_140.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_140.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_58.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_58.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_23.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_23.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_115.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_115.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_110.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([5, 4, 6000])
+Number of samples in train_loader: 5
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_110.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_228.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_228.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_11.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_11.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_90.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_90.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_38.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_38.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_52.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_52.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_208.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_208.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_216.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_216.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_182.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([5, 4, 6000])
+Number of samples in train_loader: 5
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_182.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_98.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([10, 4, 6000])
+Number of samples in train_loader: 10
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_98.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_83.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([17, 4, 6000])
+Number of samples in train_loader: 17
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+File: grupo_83.csv — Best method: HDBSCAN, Clusters: 2, Silhouette: 0.8548, DB: 0.2214
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_255.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_255.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_172.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_172.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_17.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_17.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_173.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_173.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_252.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_252.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_108.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([5, 4, 6000])
+Number of samples in train_loader: 5
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_108.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_225.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_225.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_179.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_179.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_54.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_54.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_158.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_158.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_254.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_254.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_29.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_29.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_235.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_235.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_12.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([3, 4, 6000])
+Number of samples in train_loader: 3
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_12.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_157.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_157.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_35.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_35.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_112.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_112.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_212.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_212.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_169.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_169.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_243.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_243.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_226.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_226.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_142.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_142.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_100.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_100.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_95.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_95.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_103.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([8, 4, 6000])
+Number of samples in train_loader: 8
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_103.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_18.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_18.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_134.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_134.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_143.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_143.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_199.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_199.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_141.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_141.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_261.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_261.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_198.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_198.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_170.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_170.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_97.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([9, 4, 6000])
+Number of samples in train_loader: 9
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_97.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_94.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_94.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_223.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_223.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_260.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_260.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_85.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_85.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_196.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_196.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_168.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_168.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_231.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_231.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_15.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_15.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_211.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_211.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_9.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_9.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_195.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_195.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_45.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_45.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_106.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([3, 4, 6000])
+Number of samples in train_loader: 3
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_106.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_126.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_126.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_41.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_41.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_51.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_51.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_87.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([15, 4, 6000])
+Number of samples in train_loader: 15
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+File: grupo_87.csv — Best method: HDBSCAN, Clusters: 2, Silhouette: 0.8824, DB: 0.0993
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_259.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_259.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_111.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_111.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_68.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_68.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_232.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_232.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_253.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_253.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_53.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_53.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_5.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_5.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_152.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_152.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_190.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_190.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_74.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_74.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_62.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_62.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_217.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_217.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_221.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_221.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_201.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_201.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_267.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_267.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_99.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_99.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_6.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_6.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_224.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_224.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_207.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_207.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_250.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_250.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_233.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_233.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_210.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_210.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_79.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([9, 4, 6000])
+Number of samples in train_loader: 9
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_79.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_194.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([8, 4, 6000])
+Number of samples in train_loader: 8
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_194.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_247.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_247.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_197.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_197.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_28.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_28.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_93.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([3, 4, 6000])
+Number of samples in train_loader: 3
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_93.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_2.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_2.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_20.csv
+[ERROR] Failed to load data from grupo_20.csv: float division by zero
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_60.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_60.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_189.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_189.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_165.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_165.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_242.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_242.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_262.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_262.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_177.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_177.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_57.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_57.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_125.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_125.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_193.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_193.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_203.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_203.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_27.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_27.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_220.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_220.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_24.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_24.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_154.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_154.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_222.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_222.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_7.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_7.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_161.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_161.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_163.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_163.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_236.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_236.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_44.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_44.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_50.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_50.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_192.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_192.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_66.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_66.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_249.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_249.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_82.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_82.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_69.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_69.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_14.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_14.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_19.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_19.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_200.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_200.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_174.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_174.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_215.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_215.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_139.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_139.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_188.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_188.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_71.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_71.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_185.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_185.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_47.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_47.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_34.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_34.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_150.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_150.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_257.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_257.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_105.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_105.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_246.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_246.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_26.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_26.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_187.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_187.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_122.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_122.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_65.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_65.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_102.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_102.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_234.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_234.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_119.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_119.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_72.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_72.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_16.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_16.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_155.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_155.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_36.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_36.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_21.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_21.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_48.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_48.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_0.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_0.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_146.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_146.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_76.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_76.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_166.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_166.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_124.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_124.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_156.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_156.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_39.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_39.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_113.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_113.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_229.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_229.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_205.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_205.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_127.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_127.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_191.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_191.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_75.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([12, 4, 6000])
+Number of samples in train_loader: 12
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_75.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_86.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([10, 4, 6000])
+Number of samples in train_loader: 10
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_86.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_159.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_159.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_32.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_32.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_89.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([5, 4, 6000])
+Number of samples in train_loader: 5
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_89.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_178.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([8, 4, 6000])
+Number of samples in train_loader: 8
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_178.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_10.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_10.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_145.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([11, 4, 6000])
+Number of samples in train_loader: 11
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_145.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_3.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_3.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_31.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_31.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_251.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_251.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_101.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([5, 4, 6000])
+Number of samples in train_loader: 5
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_101.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_114.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([7, 4, 6000])
+Number of samples in train_loader: 7
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_114.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_43.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_43.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_92.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_92.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_88.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_88.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_13.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_13.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_33.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_33.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_167.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([10, 4, 6000])
+Number of samples in train_loader: 10
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+File: grupo_167.csv — Best method: HDBSCAN, Clusters: 2, Silhouette: 0.6944, DB: 0.2314
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_132.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_132.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_239.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_239.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_149.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([3, 4, 6000])
+Number of samples in train_loader: 3
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_149.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_104.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_104.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_137.csv
+[ERROR] Failed to load data from grupo_137.csv: float division by zero
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_118.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_118.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_107.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([7, 4, 6000])
+Number of samples in train_loader: 7
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_107.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_49.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_49.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_214.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_214.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_176.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_176.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_40.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_40.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_240.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_240.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_67.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_67.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_63.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_63.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_77.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([5, 4, 6000])
+Number of samples in train_loader: 5
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_77.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_264.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_264.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_164.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_164.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_70.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_70.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_153.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_153.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_80.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([5, 4, 6000])
+Number of samples in train_loader: 5
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_80.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_219.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_219.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_42.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_42.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_136.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_136.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_120.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_120.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_22.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_22.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_144.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_144.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_135.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_135.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_204.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_204.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_128.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_128.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_244.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_244.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_64.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_64.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_241.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_241.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_265.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_265.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_30.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_30.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_181.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_181.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_218.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_218.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_117.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_117.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_1.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_1.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_8.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_8.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_109.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_109.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_91.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_91.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_121.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_121.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_175.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_175.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_160.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([16, 4, 6000])
+Number of samples in train_loader: 16
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+File: grupo_160.csv — Best method: HDBSCAN, Clusters: 2, Silhouette: 0.9688, DB: 0.0513
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_148.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([20, 4, 6000])
+Number of samples in train_loader: 20
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+File: grupo_148.csv — Best method: HDBSCAN, Clusters: 2, Silhouette: 0.8825, DB: 0.1688
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_209.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_209.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_56.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_56.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_59.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_59.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_230.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_230.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_129.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([4, 4, 6000])
+Number of samples in train_loader: 4
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_129.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_162.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([6, 4, 6000])
+Number of samples in train_loader: 6
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_162.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_151.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_151.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_116.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([7, 4, 6000])
+Number of samples in train_loader: 7
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_116.csv
+
+Processing file: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Temporal_Split/grupo_186.csv
+=== Final Dataset ===
+Final tensor shape: torch.Size([2, 4, 6000])
+Number of samples in train_loader: 2
+Number of samples in val_loader: 0
+Number of samples in test_loader: 0
+[INFO] No valid clusters found in grupo_186.csv
+
+Consolidated CSV saved to: /home/sfgc10cr/Documents/TESIS/DATA_TESIS/PREDICTION/CINCHONA/ASSOCIATION/Associated_events.csv
+
+=== Global Clustering Metrics ===
+Average Silhouette Score: 0.8752
+Average Davies-Bouldin Index: 0.1349

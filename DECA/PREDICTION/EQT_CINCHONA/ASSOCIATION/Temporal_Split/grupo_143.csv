@@ -1,0 +1,5 @@
+event_id,pick_time,station,network,location,channel,phase_hint,polarity,onset,method
+413,2023-02-18 11:05:25.400,VBPN,OV,,,P,,,
+211,2023-02-18 11:05:26.000,VPTE,OV,,,P,,,
+413,2023-02-18 11:05:27.080,VBPN,OV,,,S,,,
+211,2023-02-18 11:05:28.190,VPTE,OV,,,S,,,
