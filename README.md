@@ -41,8 +41,7 @@ The decoder allows reconstruction during training, encouraging the latent space 
 - **Unsupervised clustering** of seismic detections.  
 - **PyTorch implementation** for training and inference.  
 - **HDBSCAN integration** for variable cluster discovery.  
-- Trained on **Costa Rican seismic data** (~1157 picks across multiple stations, ~3471 waveforms).  
-- Capable of improving **low-magnitude event detection** in automatic catalogs.  
+- Trained on **Costa Rican seismic data** (~1157 picks across multiple stations, ~3471 waveforms).   
 
 ---
 
